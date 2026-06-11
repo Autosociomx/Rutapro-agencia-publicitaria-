@@ -1,0 +1,6 @@
+{
+  "name": "Ruta Pro Elite",
+  "description": "Control total de tu negocio de reparto con el asistente inteligente de Ruta Pro Elite, impulsado por Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
